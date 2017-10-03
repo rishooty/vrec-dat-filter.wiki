@@ -1,7 +1,7 @@
 # V's Recommended Dat Filter
 
 ## What is it and what does it do?
-V's Recommended Dat Filter is a set of python scripts and binaries that allow one to filter a dat file
+It's a set of python binaries that allow one to filter a dat file
 to only the most likely desired games. It utilizes scrapy and [V's Recommended Wiki](http://vsrecommendedgames.wikia.com/wiki/) to get a list of
 popular and highly recommended games for any platform, then creates a new dat file based on the results.
 You can however, provide your own txt or csv lists as well.
