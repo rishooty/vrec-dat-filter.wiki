@@ -17,10 +17,12 @@ In terminal, run:
 
 The name of the system you want to scrape for is the domain of that system's page. So in this example,
 NES is derived from: http://vsrecommendedgames.wikia.com/wiki/NES.
+![Domain Example](https://github.com/rishooty/vrec-dat-filter/blob/master/photos/vrec-domain.png)
 
 Note the 'Famicom' after the main system name. This is a subsection of that same page. Oftentimes
 V's breaks up subcategories of a console into tabs. However, dat files are usually inclusive
 of other regions and accessories. So to get around this, you'd add each section you want to include separated by commas.
+![Sub Example](https://github.com/rishooty/vrec-dat-filter/blob/master/photos/vrec-sub.png)
 
 In this instance, the no-intro NES dat file includes both American and Japanese regions. However, v's separates Japan(Famicom) into it's own subsection.
 
@@ -37,6 +39,7 @@ There's a custom output path option as well. It will generate
 ```
 ./vrec scrape NES,Famicom --csv-out='recommendedNES.csv'
 ```
+![Listtemp.csv](https://github.com/rishooty/vrec-dat-filter/blob/master/photos/vrec-listtemp.png)
 
 ## Clean Only
 
@@ -47,16 +50,7 @@ it will just use the most recently generated 'listTemp.csv' by default.
 ```
 ./vrec clean 'testDat/Nintendo - Nintendo Entertainment System (20170719-133541).dat' --dat-in='goodnesgames.txt'
 ```
-
-Example custom txt:
-```
-goodnesgames.txt
-----------------------------
-1943: The Battle of Midway
-A Boy and His Blob: Trouble on Blobolonia
-Abadox
-....
-```
+![Example txt](https://github.com/rishooty/vrec-dat-filter/blob/master/photos/vrec-txt.png)
 
 ## Directory Clean
 
