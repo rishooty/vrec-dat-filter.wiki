@@ -36,3 +36,4 @@ vrec.exe -h
 ```
 vrec32.exe -h
 ```
+![Help Example](https://github.com/rishooty/vrec-dat-filter/blob/master/photos/vrec-usage.png)
