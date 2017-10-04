@@ -1,4 +1,7 @@
-1. [Main](Usage#clean-only)
+1. [Main](Usage#main)
+2. [Scrape Only](Usage#scrape-only)
+3. [Clean Only](Usage#clean-only)
+4. [Reddit Relevancy Filtering](Usage#reddit-relevancy-filtering) 
 
 *Note: The examples of this tutorial will use the Linux 64-bit binary.* 
 
