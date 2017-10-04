@@ -11,3 +11,15 @@
     * [ClrMamePro](https://mamedev.emulab.it/clrmamepro/)
     * [RomCenter](http://www.romcenter.com/) (4.x beta doesn't work with wine)
     * [Romulus](http://romulus.net63.net/)
+
+## Setup
+
+Download any of the following binaries to the directory of your choice:
+
+[Linux 64-Bit](https://github.com/rishooty/vrec-dat-filter/raw/master/dist/vrec)
+
+[Linux 32-Bit](https://github.com/rishooty/vrec-dat-filter/raw/master/dist/vrec32)
+
+[Windows 64-Bit](https://github.com/rishooty/vrec-dat-filter/raw/master/dist/vrec.exe)
+
+[Windows 32-Bit](https://github.com/rishooty/vrec-dat-filter/raw/master/dist/vrec32.exe)
