@@ -22,9 +22,21 @@ Download any of the following binaries to the directory of your choice:
 
 [Windows 32-Bit](https://github.com/rishooty/vrec-dat-filter/raw/master/dist/vrec32.exe)
 
-That's it! You can test it real quick by running the following:
+That's it! You can test it real quick by running the following from terminal:
 
-
-Linux 64-Bit - ```
-./vrec scrape NES,Famicom
+Linux 64-Bit -
+```
+./vrec -h
+```
+Linux 32-Bit -
+```
+./vrec32 -h
+```
+Windows 64-Bit -
+```
+vrec.exe -h
+```
+Windows 64-Bit -
+```
+vrec32.exe -h
 ```
