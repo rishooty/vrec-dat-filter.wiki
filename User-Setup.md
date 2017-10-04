@@ -1,5 +1,3 @@
-1. [Requirements](User-Setup#requirements)
-
 ## Requirements
 * Linux 32/64 distro with glibc 2.15+
     * *Binaries are compiled on current Linux Mint*
