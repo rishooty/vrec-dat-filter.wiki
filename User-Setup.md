@@ -28,7 +28,7 @@ That's it! You can test it real quick by running the following from terminal:
 ```
 ./vrec32 -h
 ```
-**Windows 64-Bit**
+**Windows 32-Bit**
 ```
 vrec.exe -h
 ```
