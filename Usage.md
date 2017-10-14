@@ -30,7 +30,7 @@ In this instance, the no-intro NES dat file includes both American and Japanese 
 
 ## Scrape Only
 
-This function just generates a csv datafile from V's. In this case all you would include is the system name(s):
+This function just generates a ".csv" datafile from V's. In this case all you would include is the system name(s):
 
 ```
 ./vrec scrape NES,Famicom
@@ -47,14 +47,14 @@ There's a custom output path option as well. It will generate
 ## Clean Only
 
 This function just filters a dat file, but allows you to provide your own list of games to keep.
-You can provide either a previously generated csv, or a newline delimited textfile list. If no file is provided,
+You can provide either a previously generated ".csv", or a newline delimited textfile list. If no file is provided,
 it will just use the most recently generated 'listTemp.csv' by default.
 
 ```
 ./vrec clean 'testDat/Nintendo - Nintendo Entertainment System (20170719-133541).dat' --dat-in='goodnesgames.txt'
 ```
 
-![Example txt](https://github.com/rishooty/vrec-dat-filter/blob/master/photos/vrec-txt.png)
+![Example textfile](https://github.com/rishooty/vrec-dat-filter/blob/master/photos/vrec-txt.png)
 
 ## Directory Clean
 
