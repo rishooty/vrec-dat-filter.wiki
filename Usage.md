@@ -22,7 +22,7 @@ NES is derived from: http://vsrecommendedgames.wikia.com/wiki/NES.
 
 Note the 'Famicom' after the main system name. This is a subsection of that same page. Oftentimes
 V's breaks up subcategories of a console into tabs. However, dat files are usually inclusive
-of other regions and accessories. So to get around this, you'd add each section you want to include separated by commas.
+of other regions and accessories. Alternatively, you would add each section you want to include separated by commas.
 
 ![Sub Example](https://github.com/rishooty/vrec-dat-filter/blob/master/photos/vrec-sub.png)
 
@@ -79,8 +79,8 @@ As standalone:
 
 ## Reddit Relevancy Filtering
 
-A user on Reddit requested I add a secondary filtering method that checks to see if any of the games
-have been discussed recently. This functionality is now available as an option in both 'main' and 'clean'.
+This feature is a secondary filtering method that checks to see if any of the games
+have been discussed on Reddit recently. This functionality is available as an option in both 'main' and 'clean'.
 
 ```
 ./vrec main NES,Famicom' 'testDat/Nintendo - Nintendo Entertainment System (20170719-133541).dat' --reddit-filter='month'
@@ -90,7 +90,7 @@ have been discussed recently. This functionality is now available as an option i
 ./vrec clean 'testDat/Nintendo - Nintendo Entertainment System (20170719-133541).dat' --reddit-filter='month' --reddit_system='NES,Famicom'
 ```
 
-This will check each game for discussions on reddit within a given amount of time. If the game hasn't been discussed at all, it will be removed from the final list.
+This will check each game for discussions on Reddit within a given amount of time. If the game hasn't been discussed at all, it will be removed from the final list.
 * --reddit-filter both enables the filter and specifies how far back to search for the game.
 * --reddit-system is an additional term that's tacked onto the search for better results, most likely the system name.
     * This defaults to the system argument for main (ex: 'NES, Famicom')
