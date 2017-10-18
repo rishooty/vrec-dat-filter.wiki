@@ -8,7 +8,7 @@
 
 ## Main, aka scrape 'n clean
 
-The main functionality scrapes a v's page and uses those results to filter a dat in a single command.
+The main functionality scrapes a v's page for recommended games, then uses those results to filter a dat to only those games. It does this by comparing each rom name in the dat file vs. each game name in the list of scraped results. The strings are loosely matched with an algorithm called fuzzy matching. If the fuzzy match fails to achieve 90% accuracy or more, the game is removed from the final dat file. This accuracy can be adjusted with the --accuracy option.
 
 In terminal, run:
 ```
@@ -22,7 +22,7 @@ NES is derived from: http://vsrecommendedgames.wikia.com/wiki/NES.
 
 Note the 'Famicom' after the main system name. This is a subsection of that same page. Oftentimes
 V's breaks up subcategories of a console into tabs. However, dat files are usually inclusive
-of other regions and accessories. Alternatively, you would add each section you want to include separated by commas.
+of other regions and accessories.
 
 ![Sub Example](https://github.com/rishooty/vrec-dat-filter/blob/master/photos/vrec-sub.png)
 
@@ -30,7 +30,7 @@ In this instance, the no-intro NES dat file includes both American and Japanese 
 
 ## Scrape Only
 
-This function just generates a ".csv" datafile from V's. In this case all you would include is the system name(s):
+This function just scrapes a ".csv" from V's without running it against a dat file. In this case all you would include is the system name(s):
 
 ```
 ./vrec scrape NES,Famicom
