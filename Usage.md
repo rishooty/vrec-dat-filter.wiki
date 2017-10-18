@@ -6,6 +6,20 @@
 
 *Note: The examples of this tutorial will use the Linux 64-bit binary.* 
 
+This program is divided into 4 separate functions. You specify which one you want to run with the first argument. For example:
+```
+./vrec main ...
+```
+```
+./vrec scrape ...
+```
+```
+./vrec clean ...
+```
+```
+./vrec dir-clean ...
+```
+
 ## Main, aka scrape 'n clean
 
 The main functionality scrapes a v's page for recommended games, then uses those results to filter a dat to only those games. It does this by comparing each rom name in the dat file vs. each game name in the list of scraped results. The strings are loosely matched with an algorithm called fuzzy matching. If the fuzzy match fails to achieve 90% accuracy or more, the game is removed from the final dat file. This accuracy can be adjusted with the --accuracy option.
