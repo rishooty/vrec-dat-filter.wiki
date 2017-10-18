@@ -41,10 +41,12 @@ The second argument is the path of the datfile you want to process.
 
 ## Scrape Only
 
-This function just scrapes a ".csv" from V's without running it against a dat file. In this case all you would include is the system name(s):
-
+This function just scrapes a ".csv" from V's without running it against a dat file. In this case you'd only provide the system argument:
 ```
 ./vrec scrape NES,Famicom
+```
+```
+./vrec scrape system
 ```
 
 There's a custom output path option as well. It will generate
@@ -57,13 +59,17 @@ There's a custom output path option as well. It will generate
 
 ## Clean Only
 
-This function just filters a dat file, but allows you to provide your own list of games to keep.
-You can provide either a previously generated ".csv", or a newline delimited textfile list. If no file is provided,
-it will just use the most recently generated 'listTemp.csv' by default.
+This function just filters a dat file without scraping V's, but allows you to provide your own list of games to keep.
+You can provide either a previously generated ".csv", or a newline delimited textfile list. If no file is provided, it will just use the most recently generated 'listTemp.csv' by default.
 
 ```
-./vrec clean 'testDat/Nintendo - Nintendo Entertainment System (20170719-133541).dat' --dat-in='goodnesgames.txt'
+./vrec clean 'testDat/Nintendo - Nintendo Entertainment System (20170719-133541).dat' --csv-in='goodnesgames.txt'
 ```
+```
+./vrec clean dat-in --csv-in
+```
+
+The dat-in argument is the path to the dat file you want to process, just as in the main function, while the csv-in option is the path to the ".csv/.txt" list of games you'd like to keep.
 
 ![Example textfile](https://github.com/rishooty/vrec-dat-filter/blob/master/photos/vrec-txt.png)
 
@@ -87,6 +93,10 @@ As standalone:
 ```
 ./vrec dir-clean 'testDat/Nintendo - Nintendo Entertainment System (20170719-133541)clean.dat' 'roms/nes/'
 ```
+```
+./vrec dir-clean clean_dat rm_from
+```
+The clean_dat argument is the path to your already filtered dat, while the rm_from argument/option is the path you would like to delete non-matching files from.
 
 ## Reddit Relevancy Filtering
 
