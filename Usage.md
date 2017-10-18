@@ -105,7 +105,7 @@ have been discussed on Reddit recently. This functionality is available as an op
 ```
 
 This will check each game for discussions on Reddit within a given amount of time. If the game hasn't been discussed at all, it will be removed from the final list.
-* --reddit-filter both enables the filter and specifies how far back to search for the game.
+* --reddit-filter both enables the filter and specifies how far back to search for the game. It can be one of:  all, day, hour, month, week, year
 * --reddit-system is an additional term that's tacked onto the search for better results, most likely the system name.
     * This defaults to the system argument for main (ex: 'NES, Famicom')
     * This defaults to ' video game' for clean.
