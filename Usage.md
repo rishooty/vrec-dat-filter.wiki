@@ -8,16 +8,14 @@
 
 This program is divided into 4 separate functions. You specify which one you want to run with the first argument. For example:
 ```
-./vrec main ...
-```
-```
-./vrec scrape ...
-```
-```
-./vrec clean ...
-```
-```
-./vrec dir-clean ...
+usage: vrec [-h] {main,scrape,clean,dir-clean} ...
+
+positional arguments:
+  {main,scrape,clean,dir-clean}
+    main
+    scrape
+    clean
+    dir-clean
 ```
 
 ## Main, aka scrape 'n clean
