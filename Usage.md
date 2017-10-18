@@ -26,19 +26,18 @@ In terminal, run:
 ```
 ./vrec main NES,Famicom 'testDat/Nintendo - Nintendo Entertainment System (20170719-133541).dat'
 ```
+```
+./vrec main system dat-in
+```
 
 The name of the system you want to scrape for is the domain of that system's page. So in this example,
-NES is derived from: http://vsrecommendedgames.wikia.com/wiki/NES.
+NES is derived from: http://vsrecommendedgames.wikia.com/wiki/NES. It can also be a comma separated list of subcategories for that same system. Famicom is a subcategory of NES for example, so to include Japanese games in your results the system argument would be: 'NES,Famicom'.
+
+The second argument is the path of the datfile you want to process.
 
 ![Domain Example](https://github.com/rishooty/vrec-dat-filter/blob/master/photos/vrec-domain.png)
 
-Note the 'Famicom' after the main system name. This is a subsection of that same page. Oftentimes
-V's breaks up subcategories of a console into tabs. However, dat files are usually inclusive
-of other regions and accessories.
-
 ![Sub Example](https://github.com/rishooty/vrec-dat-filter/blob/master/photos/vrec-sub.png)
-
-In this instance, the no-intro NES dat file includes both American and Japanese regions. However, v's separates Japan(Famicom) into it's own subsection.
 
 ## Scrape Only
 
